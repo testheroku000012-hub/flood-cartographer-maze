@@ -1,6 +1,11 @@
 # The Flood Cartographer
 
-A maze game where the maze fights back with water.
+[![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+![rank](https://make.fun/badge/best-maze-game-20261212-1200/testheroku000012-hub/flood-cartographer-maze/rank.svg)
+![reward](https://make.fun/badge/best-maze-game-20261212-1200/testheroku000012-hub/flood-cartographer-maze/reward.svg)
+
+A maze game where the maze fights back with water. Entered in
+[make.fun's Make the best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
 
 The river is redrawing the town. You are its cartographer: the survey charts
 that prove where the streets used to be are scattered through three flooded
