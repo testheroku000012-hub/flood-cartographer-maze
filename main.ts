@@ -1,16 +1,13 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// The Flood Cartographer — make.fun program/v1 entrypoint (Node 22, stdlib only).
+// The game itself is the static game/ folder beside this file: a tide maze in
+// plain canvas + ES modules, no library, no network, no assets. This program
+// hands it in: it copies game/ and screenshots/ to the output directory and
+// writes dossier.json (the summary the judge reads) with the vendored library.
+// The entry name is logged so a grader run is identifiable in its own output.
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Local run:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Playtest:   node tests/playtest.mjs
+console.log('The Flood Cartographer: handing in game/ + screenshots/ + dossier');
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
